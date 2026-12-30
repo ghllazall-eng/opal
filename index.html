@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>اُپال</title>
+<meta name="claude:search" content="فروشگاه اپال با تم کرم: دوخت سفارشی و اکسسوری، سبد خرید، پیگیری سفارش و گفتگو.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8f5;--card:#ffffff;--ink:#3a2224;--pink:#ffd4ca;--soft:#ffe7e1;--gold:#ee8c7c;--deep:#c4433a;--on:#ffffff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#231617;--card:#312022;--ink:#f7e9e7;--pink:#8a3c35;--soft:#572b27;--deep:#ff9d8f;--on:#33090f}}
+:root[data-theme="dark"]{--bg:#231617;--card:#312022;--ink:#f7e9e7;--pink:#8a3c35;--soft:#572b27;--deep:#ff9d8f;--on:#33090f}
+*{box-sizing:inherit;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.8 Vazirmatn,Tahoma,sans-serif;padding-bottom:90px}
+header{background:var(--pink);text-align:center;padding:20px}
+header img{border-radius:50%;width:110px;height:110px}
+a{color:inherit;font-weight:600}h1{font-size:40px;line-height:1.4}h2{font-size:17px}
+main,nav{max-width:560px;margin:auto;padding:0 14px}
+nav{display:flex;gap:8px;overflow-x:auto;padding-block:12px}
+button,input,select{font:inherit;color:inherit}
+button,select{border:0;border-radius:99px;background:var(--soft);padding:5px 14px;cursor:pointer;white-space:nowrap}
+button.on,.go{background:var(--deep);color:var(--on)}
+article{background:var(--card);border:1px dashed var(--gold);border-radius:20px;padding:14px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+input{width:90px;background:var(--card);border:1px solid var(--pink);border-radius:12px;padding:5px 10px}
+.dot{width:30px;height:30px;padding:0;border:2px solid var(--gold)}
+.dot.on{outline:3px solid var(--deep);outline-offset:2px}
+#bar{position:fixed;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg)}
+#bar button{display:block;width:100%;max-width:532px;margin:auto;padding:11px}
+dialog{width:min(94vw,500px);border:0;border-radius:22px;background:var(--bg);color:var(--ink);padding:18px}
+.tag{background:var(--soft);border:1px solid var(--gold);border-radius:8px;padding:0 8px;font-size:12px;margin-inline-start:6px}button.off{opacity:.4;text-decoration:line-through}button.dot.off{background-image:linear-gradient(45deg,transparent 45%,#888 45% 55%,transparent 55%)!important}
+header svg{display:block;margin:auto}#home{display:flex;justify-content:center;gap:18px;padding:30px 10px}#home button{width:145px;height:145px;border-radius:50%;background:var(--card);border:3px dashed var(--gold);font-size:22px;font-weight:800}#custom{background:var(--card);border-radius:20px;padding:14px;margin-bottom:12px}#custom input,#custom textarea{width:100%;margin-bottom:8px}textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--pink);border-radius:12px;padding:8px}[hidden]{display:none!important}
+</style></head><body>
+<header><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="130" height="130" role="img" aria-label="Opal">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6cdbf"/><stop offset=".35" stop-color="#f7e7b2"/><stop offset=".65" stop-color="#bfe3d6"/><stop offset="1" stop-color="#cfc6ee"/></linearGradient></defs>
+<circle cx="100" cy="100" r="97" fill="#fff9f7" stroke="#ee8c7c" stroke-width="3"/>
+<circle cx="100" cy="100" r="87" fill="none" stroke="#ee8c7c" stroke-width="1.5" stroke-dasharray="5 6"/>
+<ellipse cx="100" cy="83" rx="32" ry="42" fill="url(#g)" stroke="#ee8c7c" stroke-width="4"/>
+<path d="M84 70 Q90 52 106 49" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M52 118 C70 92 118 132 150 62" fill="none" stroke="#c4433a" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M146 72 L158 44" stroke="#c4433a" stroke-width="5" stroke-linecap="round"/>
+<text x="100" y="164" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="5" fill="#a8362f">OPAL</text></svg><h1>اُپال</h1><p>دوخت سفارشی و اکسسوری دست‌ساز</p><p><a href="https://instagram.com/opal_sew" target="_blank" rel="noopener">اینستای خیاطی: opal_sew</a><br><a href="https://instagram.com/opal_estore" target="_blank" rel="noopener">اینستای اکسسوری: opal_estore</a></p><p><a id="msg">پیام به فروشنده</a> | <button id="track">پیگیری سفارش</button></p></header>
+<div id="home"><button data-sec="sew">خیاطی</button><button data-sec="acc">اکسسوری</button></div>
+<div id="code" style="display:flex;gap:8px;justify-content:center;padding:0 16px 20px"><input id="pcode" placeholder="کد محصول" aria-label="کد محصول" style="width:170px"><button data-code>برو</button></div>
+<div id="back" style="text-align:center;margin-top:10px" hidden><button data-sec="">بازگشت</button></div>
+<div id="shop" hidden><nav style="padding-bottom:0"><input id="find" type="search" placeholder="جستجو در محصولات" aria-label="جستجو" style="width:100%"></nav><nav id="cats"></nav><main><div id="custom" hidden><h2>سفارش دوخت دلخواه</h2><label>عکس مدل: <input id="cfile" type="file" accept="image/*"></label><textarea id="cdesc" rows="3" maxlength="600" style="width:100%" placeholder="مدل، پارچه، رنگ و اندازه‌ها (دور سینه، کمر، قد)"></textarea><input id="cphone" inputmode="tel" placeholder="شماره تماس"><button class="go" data-quote>درخواست قیمت</button><p id="cres"></p></div></main><main id="list"></main></div>
+<div id="bar"><button class="go" id="open"></button></div><dialog id="dlg"></dialog>
+<script>
+// فقط این خط را عوض کن
+const API="https://script.google.com/macros/s/AKfycbzwej-Il9Rw7bC35itS_1GMbBsYmDIpLIn0dBuFPDF-zfRXUI7qODR7c_I8F_lCvjOt/exec";
+
+const $=s=>document.querySelector(s),fa=v=>v.toLocaleString("fa-IR"),money=v=>fa(Math.round(v))+" تومان";
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const latin=s=>s.replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d)).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\/٫]/g,".");
+const C={"سفید":"#fff","مشکی":"#222","صورتی":"#f08fb4","قرمز":"#c62839","کرم":"#e8d3b0","آبی":"#3b6fd4","سبز":"#3f9d5a","زرد":"#f2c94c","طوسی":"#999","قهوه‌ای":"#6d4a36","بنفش":"#8d5ab5","نارنجی":"#f2994a"};
+let items=[],st=[],cat="همه",find="",sec="";const cart=new Map((()=>{try{return JSON.parse(localStorage.getItem("opalCart"))||[]}catch(e){return []}})());
+const vname=i=>items[i].v.length?items[i].v[st[i].k]?.[0]:"";
+const left=i=>{const x=items[i];return x.v.length?(x.v[st[i].k]?.[1]??Infinity):x.stock};
+const qty=i=>{const v=Number(latin(st[i].q));return (items[i].m?v>=.1&&v<=100:Number.isInteger(v)&&v>=1&&v<=500)?Math.round(v*100)/100:0};
+const pct=l=>Math.max(l.off||0,l.qn&&l.q>=l.qn?l.qp:0);
+const price=l=>Math.round(l.p*l.q*(100-pct(l))/100);
+const total=()=>[...cart.values()].reduce((s,l)=>s+price(l),0);
+function draw(){
+$("#home").hidden=!!sec;$("#code").style.display=sec?"none":"flex";$("#back").hidden=$("#shop").hidden=!sec;$("#custom").hidden=sec!=="sew";
+$("#cats").innerHTML=["همه",...new Set(items.filter(x=>x.s===sec).map(x=>x.c))].map(c=>`<button data-cat="${esc(c)}" class="${c===cat?"on":""}">${esc(c)}</button>`).join("");
+$("#list").innerHTML=items.map((x,i)=>{
+if(x.s!==sec||(cat!=="همه"&&x.c!==cat)||!(x.n+" "+x.c+" "+x.id).toLowerCase().includes(find.toLowerCase()))return"";
+const n=left(i);
+return `<article id="p${i}">${x.img||x.vp?.[st[i].k]?`<img data-id="${x.id}" data-v="${x.vp?.[st[i].k]?st[i].k:-1}" alt="${esc(x.n)}" title="برای بزرگ‌نمایی بزنید" style="display:none;width:100%;max-height:320px;object-fit:contain;border-radius:14px;cursor:zoom-in">`:""}
+<h2>${esc(x.n)}${x.neu?'<span class="tag">جدید</span>':""}${n>0&&n<=3&&(!x.v.length||st[i].k>=0)?`<span class="tag">آخرین موجودی</span>`:""}${n===0?'<span class="tag">تمام شده</span>':""}</h2>
+<div>${esc(x.d||"")}</div><div>${x.v.length&&st[i].k<0?"رنگ یا سایز را انتخاب کنید":n>0?"موجودی: "+fa(n)+(x.m?" متر":" عدد"):""}</div><div>${x.m?"هر متر":"هر عدد"} ${money(x.p)}</div>
+${x.off?`<span class="tag">${fa(x.off)}٪ تخفیف: ${money(x.p*(100-x.off)/100)}</span>`:""}${x.qn&&x.qp>x.off?`<span class="tag">از ${fa(x.qn)} ${x.m?"متر":"عدد"}: ${fa(x.qp)}٪ تخفیف</span>`:""}
+${x.v.length?`<div class="row">${x.v.map((v,k)=>`<button data-i="${i}" data-k="${k}" class="${st[i].k===k?"on":""} ${v[1]?"":"off"}">${C[v[0].split(" ")[0]]?`<span style="display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid #888;background:${C[v[0].split(" ")[0]]}"></span> `:""}${esc(v[0])} (${fa(v[1])})</button>`).join("")}</div>`:""}
+<div class="row">${x.m?"متراژ":"تعداد"}: <input inputmode="decimal" data-q="${i}" value="${esc(st[i].q)}" aria-label="مقدار"><button class="go" data-add="${i}">${n===0?"موجود شد خبرم کن":"افزودن به سبد"}</button></div>
+${items.some(y=>y.n===x.set)?`<div class="row"><button data-set="${esc(x.set)}">ست پیشنهادی: ${esc(x.set)}</button></div>`:""}</article>`}).join("")||"<p>چیزی پیدا نشد.</p>";bar();loadPhotos()}
+function openProduct(code){const x=items.find(y=>y.id.toLowerCase()===String(code||"").trim().toLowerCase());if(!x)return false;
+sec=x.s;cat="همه";find=x.id;$("#find").value=x.id;draw();return true}
+function bar(){try{localStorage.setItem("opalCart",JSON.stringify([...cart]))}catch(e){}$("#open").textContent=cart.size?`سبد خرید (${fa(cart.size)}): ${money(total())}`:"سبد خرید خالی است"}
+function sheet(){$("#dlg").innerHTML="<h2>سبد خرید</h2>"+([...cart].map(([k,l],n)=>`<div class="row">${esc(l.name)}: ${fa(l.q)} ${l.u}، ${money(price(l))} <button data-rm="${n}">حذف</button></div>`).join("")||"<p>سبد خالی است.</p>")+`<p><b>جمع: ${money(total())}</b></p>${cart.size?`<div class="row"><select id="method" aria-label="روش ارسال" style="width:100%"></select></div>
+<div class="row"><input id="name" placeholder="نام و نام خانوادگی" style="width:100%"><input id="phone" inputmode="tel" placeholder="شماره تماس" style="width:100%"><input id="address" placeholder="آدرس کامل" style="width:100%"><input id="note" placeholder="توضیحات (اختیاری)" style="width:100%"></div><p id="pay"></p><label class="row">عکس رسید: <input id="receipt" type="file" accept="image/*" style="width:100%"></label><p id="err"></p>`:""}<div class="row">${cart.size?'<button class="go" data-send>ثبت سفارش</button>':""}<button data-close>ادامه خرید</button></div>`}
+let info=null;
+const due=()=>Math.round(total())+(info.ship[$("#method").selectedIndex]?.[1]||0);
+function pay(){if(!$("#pay"))return;const m=$("#method");
+if(info&&!m.options.length){m.innerHTML=info.ship.map(o=>`<option value="${esc(o[0])}">${esc(o[0])}: ${money(o[1])}</option>`).join("");const v=load("opalForm",{}).method;if(info.ship.some(o=>o[0]===v))m.value=v}$("#pay").innerHTML=info?`مبلغ قابل پرداخت: <b>${money(due())}</b><br>شماره کارت: <b dir="ltr">${esc(info.card||"ثبت نشده")}</b><br>به نام: ${esc(info.holder)}`:"در حال دریافت اطلاعات پرداخت…"}
+const shrink=async file=>{const img=await createImageBitmap(file),k=Math.min(1,1200/Math.max(img.width,img.height)),c=document.createElement("canvas");
+c.width=img.width*k;c.height=img.height*k;c.getContext("2d").drawImage(img,0,0,c.width,c.height);return c.toDataURL("image/jpeg",.8)};
+async function send(btn){const o={action:"order"};for(const f of ["method","name","phone","address","note"])o[f]=$("#"+f).value.trim();
+o.phone=latin(o.phone).replace(/[\s-]/g,"");const file=$("#receipt").files[0],say=t=>$("#err").textContent=t;
+if(!o.name||!/^\+?\d{10,14}$/.test(o.phone)||!o.address)return say("نام، شماره تماس درست و آدرس را کامل کنید.");
+if(!info)return say("اطلاعات پرداخت هنوز نیامده.");if(!file)return say("عکس رسید را انتخاب کنید.");
+btn.disabled=true;say("در حال ارسال…");
+try{o.receipt=await shrink(file);o.total=due();o.items=[...cart.values()].map(l=>({id:l.id,v:l.v,q:l.q}));
+const r=await (await fetch(API,{method:"POST",body:JSON.stringify(o)})).json();
+if(!r.ok){btn.disabled=false;return say(r.message)}
+save("opalOrders",[...load("opalOrders",[]),{id:r.id,phone:o.phone}].slice(-10));cart.clear();bar();$("#dlg").innerHTML=`<h2>سفارش ثبت شد ✓</h2><p>برای پیگیری، همین شماره تماس را در «پیگیری سفارش» وارد کنید.</p><p>نتیجه بررسی رسید را از «پیگیری سفارش» ببینید.</p><div class="row"><button data-close>باشه</button></div>`}
+catch(e){say("پاسخی نرسید. قبل از ارسال دوباره با فروشنده تماس بگیرید.");btn.disabled=false}}
+document.addEventListener("change",e=>{if(e.target.id==="method")pay()});
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const token=load("opalChat",null)||[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,"0")).join("");save("opalChat",token);
+let timer;const stop=()=>clearInterval(timer);
+$("#dlg").addEventListener("close",stop);
+async function refreshChat(){try{const list=await(await fetch(API+"?api=chat&t="+token)).json(),box=$("#msgs");if(box)box.innerHTML=list.map(m=>`<p><b>${m.mine?"شما":"فروشنده"}:</b> ${esc(m.text)}</p>`).join("")||"<p>پیامت را بنویس.</p>"}catch(e){}}
+function contact(){stop();$("#dlg").innerHTML='<h2>پیام به فروشنده</h2><div id="msgs" style="max-height:40vh;overflow:auto">…</div><div class="row"><input id="mtext" maxlength="500" placeholder="پیام" style="width:100%"><label>عکس: <input id="mfile" type="file" accept="image/*" style="width:100%"></label><button class="go" data-msg>ارسال</button><button data-close>بستن</button></div><p><a href="https://t.me/ghlazal" target="_blank" rel="noopener">یا در تلگرام پیام بده</a></p>';if(!$("#dlg").open)$("#dlg").showModal();refreshChat();timer=setInterval(refreshChat,15000)}
+async function quote(btn){const desc=$("#cdesc").value.trim(),phone=latin($("#cphone").value.trim()),file=$("#cfile").files[0],say=t=>$("#cres").textContent=t;
+if((!desc&&!file)||!/^\+?\d{10,14}$/.test(phone))return say("عکس یا توضیح، و شماره تماس درست را وارد کنید.");btn.disabled=true;say("در حال ارسال…");
+try{const image=file?await shrink(file):"";const r=await(await fetch(API,{method:"POST",body:JSON.stringify({action:"chat",t:token,text:"درخواست دوخت ("+phone+")\n"+desc,image})})).json();
+if(r.ok){$("#cdesc").value="";$("#cfile").value="";say("ارسال شد. قیمت را در «پیام به فروشنده» ببینید.")}else say("ارسال نشد.")}catch(e){say("ارسال نشد.")}btn.disabled=false}
+async function sendChat(btn){const text=$("#mtext").value.trim(),file=$("#mfile").files[0];if(!text&&!file)return;btn.disabled=true;
+try{const image=file?await shrink(file):"";const r=await(await fetch(API,{method:"POST",body:JSON.stringify({action:"chat",t:token,text,image})})).json();if(r.ok){$("#mtext").value="";$("#mfile").value="";await refreshChat()}else alert("پیام ارسال نشد.")}catch(e){alert("پیام ارسال نشد.")}btn.disabled=false}
+const status=phone=>fetch(API+"?api=status&phone="+encodeURIComponent(phone)).then(r=>r.json()).then(r=>r.status);
+const myPhone=()=>load("opalOrders",[]).at(-1)?.phone||"";
+function check(){const phone=latin($("#tph").value.trim());if(!phone)return;$("#tres").textContent="در حال بررسی…";status(phone).then(t=>$("#tres").textContent=t).catch(()=>$("#tres").textContent="پاسخی نرسید.")}
+function showOrders(){$("#dlg").innerHTML=`<h2>پیگیری سفارش</h2><div class="row"><input id="tph" inputmode="tel" placeholder="شماره تماس" value="${esc(myPhone())}" style="width:100%"></div><p id="tres" style="white-space:pre-line"></p><div class="row"><button class="go" data-check>بررسی</button><button data-close>بستن</button></div>`;
+stop();if(!$("#dlg").open)$("#dlg").showModal();check();timer=setInterval(()=>{if($("#tph"))check()},20000)}
+$("#msg").href="#";$("#msg").removeAttribute("target");$("#msg").addEventListener("click",e=>{e.preventDefault();contact()});
+$("#track").addEventListener("click",showOrders);
+const fill=()=>{const saved=load("opalForm",{});for(const k in saved)if($("#"+k))$("#"+k).value=saved[k]};
+document.addEventListener("input",e=>{if(["name","phone","address","note","method"].includes(e.target.id))save("opalForm",{...load("opalForm",{}),[e.target.id]:e.target.value})});
+if(myPhone())status(myPhone()).then(t=>{if(!t.includes(" | "))return;const b=document.createElement("button");b.textContent="آخرین سفارش: "+t.split(" | ")[0];b.style.cssText="display:block;margin:10px auto 0";b.onclick=showOrders;$("header").after(b)}).catch(()=>{});
+document.addEventListener("input",e=>{const d=e.target.dataset;if(d.q!==undefined)st[d.q].q=e.target.value});
+$("#find").addEventListener("input",e=>{find=e.target.value.trim();draw()});
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+if(d.sec!==undefined){sec=d.sec;cat="همه";find="";$("#find").value="";draw();scrollTo(0,0)}
+else if("quote" in d)quote(b);
+else if("code" in d){if(!openProduct($("#pcode").value))b.textContent="پیدا نشد"}
+else if(d.cat){cat=d.cat;draw()}else if(d.k){st[d.i].k=+d.k;draw()}
+else if(d.set){sec=items.find(x=>x.n===d.set).s;cat="همه";find="";$("#find").value="";draw();$("#p"+items.findIndex(x=>x.n===d.set)).scrollIntoView()}
+else if(d.add){const i=d.add,x=items[i],q=qty(i),v=vname(i),key=x.id+"|"+v,have=cart.get(key)?.q||0;
+if(x.v.length&&st[i].k<0)b.textContent="اول رنگ یا مدل را انتخاب کنید";
+else if(left(i)===0)contact();
+else if(!q)b.textContent="مقدار درست نیست";
+else if(have+q>left(i))b.textContent="موجودی کافی نیست";
+else{cart.set(key,{id:x.id,v,name:x.n+(v?"، "+v:""),p:x.p,off:x.off,qn:x.qn,qp:x.qp,u:x.m?"متر":"عدد",q:Math.round((have+q)*100)/100});b.textContent="اضافه شد ✓";bar()}
+setTimeout(()=>b.textContent=left(i)===0?"موجود شد خبرم کن":"افزودن به سبد",1500)}
+else if(d.rm){cart.delete([...cart.keys()][d.rm]);sheet();fill();pay();bar()}
+else if(b.id==="open"){sheet();fill();pay();$("#dlg").showModal();if(!info)fetch(API+"?api=info").then(r=>r.json()).then(d=>{info=d;pay()}).catch(()=>{})}
+else if("close" in d)$("#dlg").close();
+else if("send" in d)send(b);
+else if("msg" in d)sendChat(b);
+else if("check" in d)check();});
+const photos={};
+function loadPhotos(){document.querySelectorAll("img[data-id]").forEach(async el=>{const id=el.dataset.id,k=el.dataset.v,key=id+"|"+k;
+photos[key]??=fetch(API+"?api=photo&id="+encodeURIComponent(id)+"&k="+k).then(r=>r.json()).then(r=>r.src).catch(()=>"");
+const src=await photos[key];if(src){el.src=src;el.style.display="block"}})}
+document.addEventListener("click",e=>{const el=e.target.closest("img[data-id]");if(!el)return;
+$("#dlg").innerHTML=`<img src="${el.src}" alt="" style="display:block;width:100%;max-height:70vh;object-fit:contain"><div class="row"><button data-close>بستن</button></div>`;$("#dlg").showModal()});
+$("#list").textContent="در حال دریافت محصولات…";bar();
+fetch(API+"?api=products").then(r=>r.json()).then(d=>{items=d;st=d.map(()=>({k:-1,q:"1"}));
+// سبد ذخیره‌شده با قیمت و موجودی امروز هماهنگ می‌شود
+for(const [k,l] of cart){const x=d.find(y=>y.id===l.id),max=x?(x.v.length?(x.v.find(v=>v[0]===l.v)?.[1]||0):x.stock):0;
+if(max<=0)cart.delete(k);else Object.assign(l,{p:x.p,off:x.off,qn:x.qn,qp:x.qp,q:Math.min(l.q,max)})}
+draw();openProduct(new URLSearchParams(location.search).get("p"))}).catch(()=>$("#list").textContent="محصولات دریافت نشد. دوباره باز کنید.");
+</script></body></html>
